@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="คลังสคริปต์สำหรับค้นหา แบ่งปัน และดูสคริปต์จากชุมชน">
+  <title>คลังสคริป</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="explore.css">
+</head>
+<body>
+  <div id="homePage">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="คลังสคริป">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>คลังสคริป</strong><small>COMMUNITY SCRIPT LIBRARY</small></span>
+      </a>
+      <nav class="top-actions" aria-label="เมนูหลัก">
+        <button class="nav-link nav-button" id="openExploreTop" type="button">สำรวจ Script</button>
+        <button class="button button-ghost account-button" id="accountButtonHome" type="button">บัญชี / เข้าสู่ระบบ</button>
+        <button class="button button-primary button-small" id="openSubmitTop" type="button">+ ส่งสคริปต์</button>
+      </nav>
+    </header>
+
+    <main id="top" class="home-main">
+      <section class="hero shell">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="live-dot"></span> COMMUNITY LIBRARY</div>
+          <h1>รวมสคริปต์ไว้ใน<br><span>ที่เดียว</span></h1>
+          <p class="hero-description">ค้นหา แบ่งปัน และคัดลอกสคริปต์ที่คุณต้องการ<br>เข้าสู่ระบบด้วย Google ก่อนส่งสคริปต์เข้าคลัง</p>
+          <div class="hero-buttons">
+            <button class="button button-primary" id="openExploreHero" type="button">สำรวจ Script <span class="arrow">↗</span></button>
+            <button class="button button-ghost" id="openSubmitHero" type="button">+ แชร์สคริปต์ของคุณ</button>
+          </div>
+          <div class="hero-note"><span class="note-icon">✓</span> สมาชิกที่เข้าสู่ระบบแล้วสามารถแบ่งปันสคริปต์ได้</div>
+        </div>
+      </section>
+
+      <section class="stats shell" aria-label="สถิติคลังสคริปต์">
+        <div class="stat-card"><span class="stat-icon">⌘</span><div><strong id="totalCount">—</strong><small>สคริปต์ที่เผยแพร่</small></div></div>
+        <div class="stat-card"><span class="stat-icon">▦</span><div><strong id="categoryCount">—</strong><small>หมวดหมู่ที่มี</small></div></div>
+        <div class="stat-card"><span class="stat-icon">↗</span><div><strong>OPEN</strong><small>คลังสคริปต์ชุมชน</small></div></div>
+      </section>
+
+      <section class="share-banner shell">
+        <div class="share-symbol">&lt;/&gt;</div>
+        <div><span class="eyebrow">MADE BY THE COMMUNITY</span><h2>มีสคริปต์ดี ๆ อยากแบ่งปันไหม?</h2><p>เข้าสู่ระบบและตั้งชื่อโปรไฟล์ก่อนส่งสคริปต์ ระบบจะแสดงรายการในคลังหลังส่งสำเร็จ</p></div>
+        <button class="button button-primary" id="openSubmitBottom" type="button">เริ่มแบ่งปัน <span class="arrow">↗</span></button>
+      </section>
+    </main>
+
+    <footer class="footer shell creator-footer">
+      <div class="footer-brand">คลังสคริป</div>
+      <div class="creator-info">
+        <strong>สร้างโดย</strong>
+        <a href="https://www.youtube.com/@BHK2Mambo" target="_blank" rel="noopener noreferrer" class="creator-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.6 3.6 12 3.6 12 3.6s-7.6 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.8.5 9.4.5 9.4.5s7.6 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+          YouTube: BHK2 Mambo
+        </a>
+        <a href="https://www.tiktok.com/@fortunehub" target="_blank" rel="noopener noreferrer" class="creator-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 6.2a5.8 5.8 0 0 1-4.2-4.9V.5h-4.1v15.2a3.1 3.1 0 1 1-2.2-3 3.2 3.2 0 0 1 1 .1V8.6a7.4 7.4 0 1 0 5.3 7.1V8a9.8 9.8 0 0 0 5.7 1.8V5.7a5.8 5.8 0 0 1-1.5.5Z"/></svg>
+          TikTok: FORTUNE HUB
+        </a>
+        <a href="https://discord.gg/cEv4Zdwqc" target="_blank" rel="noopener noreferrer" class="creator-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.1A18.8 18.8 0 0 0 15.1 3l-.6 1.2a17 17 0 0 0-5 0L8.9 3a18.8 18.8 0 0 0-4.6 2.1C1.4 9.5.6 13.8 1 18.1a18.8 18.8 0 0 0 5.7 2.9l1.2-1.9-1.9-.9.5-.4a13.5 13.5 0 0 0 10.9 0l.5.4-1.9.9 1.2 1.9a18.8 18.8 0 0 0 5.7-2.9c.5-4.9-.8-9.2-3.2-13ZM8.7 15.3c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm6.6 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"/></svg>
+          Discord: cEv4Zdwqc
+        </a>
+      </div>
+      <span class="copyright">© 2026 คลังสคริป</span>
+    </footer>
+  </div>
+
+  <main id="explorePage" class="explore-page" hidden>
+    <header class="explore-topbar">
+      <div class="explore-topbar-inner">
+        <button class="back-button" id="backHome" type="button"><span aria-hidden="true">←</span> กลับหน้าหลัก</button>
+        <div class="explore-brand"><span class="explore-brand-mark">/</span><span><strong>คลังสคริป</strong><small>DISCOVER COMMUNITY SCRIPTS</small></span></div>
+        <div class="explore-top-actions">
+          <button class="button button-ghost account-button" id="accountButtonExplore" type="button">บัญชี / เข้าสู่ระบบ</button>
+          <button class="button button-primary button-small" id="openSubmitExplore" type="button">+ ส่งสคริปต์</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="explore-content">
+      <section class="explore-intro">
+        <div>
+          <div class="eyebrow"><span class="live-dot"></span> SCRIPT DISCOVERY</div>
+          <h1>ค้นพบสคริปต์ที่ใช่</h1>
+          <p>ค้นหาและเปิดรายละเอียดสคริปต์จากคลังชุมชน</p>
+        </div>
+        <div class="explore-total"><strong id="exploreTotal">0</strong><span>สคริปต์ในคลัง</span></div>
+      </section>
+
+      <section class="explore-search-panel" aria-label="ค้นหาสคริปต์">
+        <form class="explore-search-form" id="exploreSearchForm">
+          <label class="explore-search-box" for="exploreSearchInput"><span class="search-icon">⌕</span><input id="exploreSearchInput" type="search" placeholder="ค้นหาชื่อ โค้ด หรือหมวดหมู่..." autocomplete="off" maxlength="60"><button class="search-submit" type="submit">ค้นหา</button></label>
+        </form>
+        <div class="search-suggestions">
+          <div class="suggestion-block"><div class="suggestion-title"><span>คำค้นหายอดนิยม</span><small>POPULAR</small></div><div class="suggestion-chips" id="popularSearches"><span class="muted-inline">กำลังโหลดคำค้นหา...</span></div></div>
+          <div class="suggestion-block history-block"><div class="suggestion-title"><span>ประวัติการค้นหาของคุณ</span><button class="text-button" id="clearSearchHistory" type="button">ล้างประวัติ</button></div><div class="suggestion-chips" id="recentSearches"><span class="muted-inline">ยังไม่มีประวัติการค้นหา</span></div></div>
+        </div>
+      </section>
+
+      <section class="featured-section" id="featuredSection">
+        <div class="explore-section-heading"><div><span class="eyebrow">MOST VIEWED</span><h2>สคริปต์ยอดนิยม</h2></div><span class="featured-label">อันดับ 1</span></div>
+        <div id="featuredScript" class="featured-host"><div class="featured-loading">กำลังโหลดสคริปต์ยอดนิยม...</div></div>
+      </section>
+
+      <section class="explore-list-section">
+        <div class="explore-section-heading list-heading">
+          <div><span class="eyebrow">ALL SCRIPTS</span><h2>สำรวจทั้งหมด</h2><p id="exploreResultsLabel">กำลังโหลด...</p></div>
+          <div class="explore-filters">
+            <label class="filter-label" for="exploreCategory">หมวดหมู่</label>
+            <select id="exploreCategory"><option value="all">ทุกหมวดหมู่</option></select>
+            <label class="filter-label sort-label" for="exploreSort">เรียงตาม</label>
+            <select id="exploreSort"><option value="popular">ยอดดูสูงสุด</option><option value="newest">ล่าสุด</option><option value="oldest">เก่าที่สุด</option></select>
+          </div>
+        </div>
+        <div class="card-grid explore-card-grid" id="exploreScriptGrid" aria-live="polite"></div>
+        <div class="empty-state explore-empty" id="exploreEmpty" hidden><div class="empty-symbol">⌕</div><h3>ไม่พบสคริปต์ที่ค้นหา</h3><p>ลองเปลี่ยนคำค้นหาหรือเลือกหมวดหมู่อื่น</p></div>
+        <div class="load-error" id="exploreLoadError" hidden></div>
+      </section>
+
+      <footer class="explore-footer"><span>คลังสคริป</span><span>ค้นหา • เปิดดู • แบ่งปัน</span><button class="text-button" id="exploreBackFooter" type="button">กลับหน้าหลัก ↑</button></footer>
+    </div>
+  </main>
+
+  <dialog class="modal account-modal" id="accountDialog">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><span class="eyebrow">ACCOUNT</span><h2>บัญชีผู้ใช้</h2><p>เข้าสู่ระบบเพื่อส่งสคริปต์และจัดการโปรไฟล์</p></div><button class="icon-button" type="button" data-close="accountDialog" aria-label="ปิด">×</button></div>
+      <div id="signedOutPanel">
+        <button class="google-button" id="googleSignInButton" type="button">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.9-3.6 6.1-8.9 6.1-15Z"/><path fill="#FF3D00" d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.1 1.9-6.9 1.9-5.3 0-9.8-3.6-11.4-8.4H5.8v5.3A20 20 0 0 0 24 44Z"/><path fill="#4CAF50" d="M12.6 27.5a12 12 0 0 1 0-7v-5.3H5.8a20 20 0 0 0 0 17.6l6.8-5.3Z"/><path fill="#1976D2" d="M24 12.1c3 0 5.6 1 7.7 3.1l5.8-5.8C34 6 29.5 4 24 4A20 20 0 0 0 5.8 15.2l6.8 5.3c1.6-4.8 6.1-8.4 11.4-8.4Z"/></svg>
+          ดำเนินการต่อด้วย Google
+        </button>
+        <p class="auth-note">ระบบจะเปิดหน้าต่าง Google ให้เลือกบัญชีและอีเมลที่ต้องการใช้</p>
+      </div>
+      <div id="signedInPanel" hidden>
+        <div class="account-summary"><div class="account-avatar" id="accountAvatar">U</div><div class="account-identity"><strong id="accountUsername">ผู้ใช้</strong><span id="accountEmail"></span><span class="official-badge" id="officialBadge" hidden>OFFICIAL ADMIN</span></div></div>
+        <div class="account-actions"><button class="button button-ghost" id="editProfileButton" type="button">ตั้งชื่อโปรไฟล์</button><button class="button button-ghost" id="signOutButton" type="button">ออกจากระบบ</button></div>
+        <p class="auth-note">ชื่อโปรไฟล์ที่ตั้งแล้วต้องไม่ซ้ำกับสมาชิกคนอื่น</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal profile-modal" id="profileDialog">
+    <form class="modal-panel" id="profileForm">
+      <div class="modal-heading"><div><span class="eyebrow">PROFILE SETUP</span><h2 id="profileHeading">ตั้งค่าโปรไฟล์</h2><p>เลือกชื่อที่จะแสดงในคลังสคริป</p></div><button class="icon-button" type="button" data-close="profileDialog" aria-label="ปิด">×</button></div>
+      <label class="field"><span>ชื่อโปรไฟล์ <b>*</b></span><input id="profileUsername" type="text" maxlength="24" minlength="2" autocomplete="nickname" placeholder="ตั้งชื่อโปรไฟล์ของคุณ" required></label>
+      <p class="profile-hint">ชื่อซ้ำจะไม่สามารถบันทึกได้ ชื่อ FORTUNE HUB สงวนไว้สำหรับบัญชีทางการเท่านั้น</p>
+      <div class="modal-actions"><button class="button button-primary" id="saveProfileButton" type="submit">บันทึกโปรไฟล์</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="submitDialog">
+    <form class="modal-panel" id="submitForm">
+      <div class="modal-heading"><div><span class="eyebrow">CONTRIBUTE</span><h2>ส่งสคริปต์ใหม่</h2><p>เข้าสู่ระบบและตั้งชื่อโปรไฟล์ก่อนส่ง</p></div><button class="icon-button" type="button" data-close="submitDialog" aria-label="ปิด">×</button></div>
+      <div class="form-grid">
+        <label class="field full-field"><span>ชื่อสคริปต์ <b>*</b></span><input name="title" type="text" maxlength="80" placeholder="เช่น My Utility Script" required></label>
+        <label class="field"><span>หมวดหมู่</span><select name="category"><option>ทั่วไป</option><option>Utility</option><option>UI</option><option>ระบบผู้เล่น</option><option>อื่น ๆ</option></select></label>
+        <label class="field"><span>ลิงก์ YouTube <small>ไม่บังคับ</small></span><input name="youtube_url" type="url" inputmode="url" placeholder="https://youtu.be/..."></label>
+        <div class="field full-field"><span>รูปปกจากแกลเลอรี <small>ไม่บังคับ • สูงสุด 5 MB</small></span>
+          <input id="coverFile" name="cover_file" type="file" accept="image/jpeg,image/png,image/webp,image/gif" hidden>
+          <div class="cover-picker-row"><button class="button button-ghost" id="chooseCoverButton" type="button">＋ เลือกรูปภาพ</button><span id="coverFileName" class="cover-file-name">ยังไม่ได้เลือกรูป</span></div>
+          <div class="cover-preview" id="coverPreview" hidden><img id="coverPreviewImage" alt="ตัวอย่างรูปปกที่เลือก"><button id="removeCoverButton" class="remove-cover-button" type="button">ลบรูป</button></div>
+          <input name="cover_url" type="url" inputmode="url" placeholder="หรือวางลิงก์รูปภาพ (ไม่บังคับ)" aria-label="ลิงก์รูปปก">
+        </div>
+        <label class="field full-field"><span>ลิงก์ Script / Download <small>ไม่บังคับ</small></span><input name="script_url" type="url" inputmode="url" placeholder="https://..."></label>
+        <label class="field full-field"><span>รายละเอียด <small>ไม่บังคับ</small></span><textarea name="description" rows="3" maxlength="300" placeholder="อธิบายสั้น ๆ ว่าสคริปต์นี้ทำอะไร"></textarea></label>
+        <label class="field full-field"><span>โค้ดสคริปต์ <b>*</b></span><textarea class="script-input" name="script_code" rows="9" maxlength="80000" placeholder="วางโค้ดสคริปต์ของคุณที่นี่..." required spellcheck="false"></textarea><small class="field-hint">เว็บเก็บโค้ดเป็นข้อความเพื่อให้ผู้เข้าชมอ่านและคัดลอกเท่านั้น ไม่เรียกใช้งานโค้ด</small></label>
+      </div>
+      <label class="field hp-field" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="review-notice"><span>✓</span><p>สคริปต์จะเผยแพร่ทันทีหลังส่งสำเร็จ โดยแสดงชื่อโปรไฟล์ของผู้ส่ง</p></div>
+      <div class="modal-actions"><button class="button button-ghost" type="button" data-close="submitDialog">ยกเลิก</button><button class="button button-primary" id="submitButton" type="submit">ส่งและเผยแพร่ <span class="arrow">↗</span></button></div>
+    </form>
+  </dialog>
+
+  <dialog class="modal detail-modal" id="detailDialog">
+    <div class="modal-panel detail-panel">
+      <div class="modal-heading"><div><span class="eyebrow">SCRIPT DETAILS</span><h2 id="detailTitle">Script</h2><p id="detailMeta"></p></div><button class="icon-button" type="button" data-close="detailDialog" aria-label="ปิด">×</button></div>
+      <div class="detail-view-row"><span class="detail-view-icon">◉</span><strong id="detailViews">0</strong><span>ยอดดู</span></div>
+      <div class="detail-author" id="detailAuthor"></div>
+      <p class="detail-description" id="detailDescription"></p>
+      <div class="detail-cover-wrap" id="detailCoverWrap" hidden><img id="detailCover" alt="ภาพปกสคริปต์"></div>
+      <div class="detail-link-row" id="detailLinks" hidden><a class="button button-ghost" id="detailScriptLink" href="#" target="_blank" rel="noopener noreferrer">เปิดลิงก์ Script ↗</a><a class="button button-ghost" id="detailYoutube" href="#" target="_blank" rel="noopener noreferrer">ดูวิดีโอ ↗</a></div>
+      <div class="code-heading"><span>โค้ดสคริปต์</span><button class="copy-button" id="copyDetailButton" type="button">คัดลอกโค้ด</button></div>
+      <pre class="detail-code"><code id="detailCode"></code></pre>
+      <div class="detail-actions"><button class="button button-primary" id="copyDetailBottom" type="button">คัดลอกสคริปต์</button><button class="button button-danger" id="deleteDetailButton" type="button" hidden>ลบสคริปต์</button></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
