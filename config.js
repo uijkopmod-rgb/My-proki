@@ -1,6 +1,6 @@
 window.APP_CONFIG = {
-  supabaseUrl: "YOUR_SUPABASE_PROJECT_URL",
-  supabaseAnonKey: "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY",
+  supabaseUrl: "https://tuzzclwtnkqymmyvagfw.supabase.co",
+  supabaseAnonKey: "sb_publishable_zM_gzCUw1cKCeG_Wn1cD-Q_GDp07rYz",
   siteName: "SCRIPT VAULT",
   creatorName: "Community"
 };
