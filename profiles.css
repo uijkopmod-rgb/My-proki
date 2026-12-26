@@ -1,0 +1,20 @@
+.profile-author-button{display:inline-flex;align-items:center;gap:6px;max-width:100%;border:0;background:transparent;padding:0;color:#9ba6ba;font:inherit;text-align:left;cursor:pointer}
+.profile-author-button:hover{color:#d8d2ff}
+.profile-author-button:disabled{cursor:default}
+.profile-author-button .official-badge,.public-profile-heading .official-badge{display:inline-flex;align-items:center;width:max-content;padding:3px 7px;border:1px solid rgba(70,217,197,.22);border-radius:20px;background:rgba(70,217,197,.12);color:#7ce2cf;font:700 8px Inter,sans-serif;letter-spacing:.5px}
+.public-profile-heading{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025)}
+.public-profile-avatar{width:54px;height:54px;flex:0 0 54px;font-size:22px}
+.public-profile-heading .account-identity{gap:6px}
+.public-profile-heading .account-identity strong{font-size:16px}
+.public-profile-heading #publicProfileCount{font-size:10px;color:#8995a8}
+.public-profile-scripts{display:grid;gap:8px;margin-top:15px}
+.profile-script-item{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.025);padding:12px;color:#eef1f8;text-align:left;cursor:pointer}
+.profile-script-item:hover{border-color:rgba(141,123,255,.4);background:rgba(141,123,255,.08)}
+.profile-script-item strong{font-size:11px;overflow-wrap:anywhere}
+.profile-script-item span{flex:0 0 auto;font-size:9px;color:#8995a8}
+.profile-empty{padding:22px 10px;text-align:center;color:#8995a8;font-size:11px}
+@media(max-width:640px){.public-profile-modal{width:calc(100% - 12px)}.profile-script-item{align-items:flex-start;flex-direction:column;gap:5px}}
+
+.member-badge{display:inline-flex;align-items:center;width:max-content;padding:3px 7px;border:1px solid rgba(141,123,255,.22);border-radius:20px;background:rgba(141,123,255,.10);color:#c0b7ff;font:700 8px Inter,sans-serif;letter-spacing:.35px}
+.profile-author-button{flex-wrap:wrap}
+.public-profile-heading .member-badge,.public-profile-heading .official-badge{margin-top:2px}
